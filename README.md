@@ -31,7 +31,7 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
 - 🔭 Currently building **REST APIs and AI-powered applications** with Python & FastAPI
 - 🌱 Exploring **System Design, Docker, DevOps and Cloud Technologies**
@@ -43,13 +43,12 @@
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Languages**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 **Backend**
@@ -78,21 +77,21 @@
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### ⚡ [FastAPI Backend Journey](https://github.com/dc-singh/fastapi-backend-journey)
+### [FastAPI Backend Journey](https://github.com/dc-singh/fastapi-backend-journey)
 My flagship FastAPI learning journey — building production-style REST APIs with clean architecture, validation, authentication and database integration, step by step.
 `Python` `FastAPI` `REST API` `PostgreSQL`
 
-### 💰 [Expense Tracker with Budget API](https://github.com/dc-singh/Expense_tracker_with_budget_API)
+### [Expense Tracker with Budget API](https://github.com/dc-singh/Expense_tracker_with_budget_API)
 A budget-tracking API to create expenses, set budgets and monitor spending — designed with proper REST endpoints, request validation and structured responses.
 `Python` `FastAPI` `REST API` `Swagger`
 
-### 🤖 [AI RAG Month](https://github.com/dc-singh/AI_RAG_month)
+### [AI RAG Month](https://github.com/dc-singh/AI_RAG_month)
 Exploring Retrieval-Augmented Generation (RAG) — combining LLMs with document retrieval to build smarter, AI-powered backend applications.
 `Python` `AI` `RAG` `LLM`
 
-### ✅ [Task Management](https://github.com/dc-singh/Task_management)
+### [Task Management](https://github.com/dc-singh/Task_management)
 A task-management application for creating, organising and tracking tasks — built while strengthening full-stack and API fundamentals.
 `TypeScript` `JavaScript`
 
@@ -118,7 +117,7 @@ A task-management application for creating, organising and tracking tasks — bu
 
 ---
 
-## 🤝 Connect With Me
+## Connect With Me
 
 <p align="left">
   <a href="https://www.linkedin.com/in/nakul-python-developer" target="_blank">
