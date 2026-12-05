@@ -79,7 +79,7 @@
 
 ## Featured Projects
 
-### [FastAPI Backend Journey](https://github.com/dc-singh/fastapi-backend-journey)
+### [FastAPI Backend Journey](https://github.com/dc-singh/fastapi-backend-journey-)
 My flagship FastAPI learning journey — building production-style REST APIs with clean architecture, validation, authentication and database integration, step by step.
 `Python` `FastAPI` `REST API` `PostgreSQL`
 
@@ -87,9 +87,6 @@ My flagship FastAPI learning journey — building production-style REST APIs wit
 A budget-tracking API to create expenses, set budgets and monitor spending — designed with proper REST endpoints, request validation and structured responses.
 `Python` `FastAPI` `REST API` `Swagger`
 
-### [AI RAG Month](https://github.com/dc-singh/AI_RAG_month)
-Exploring Retrieval-Augmented Generation (RAG) — combining LLMs with document retrieval to build smarter, AI-powered backend applications.
-`Python` `AI` `RAG` `LLM`
 
 ### [Task Management](https://github.com/dc-singh/Task_management)
 A task-management application for creating, organising and tracking tasks — built while strengthening full-stack and API fundamentals.
