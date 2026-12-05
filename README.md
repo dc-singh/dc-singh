@@ -126,9 +126,9 @@ A task-management application for creating, organising and tracking tasks — bu
   <a href="https://backendengineer.tech/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-2ea043?style=for-the-badge&logo=globe&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://www.coderankstudio.me/" target="_blank">
+  <!-- <a href="https://www.coderankstudio.me/" target="_blank">
     <img src="https://img.shields.io/badge/CodeRank%20Studio-6e5494?style=for-the-badge&logo=code&logoColor=white" alt="CodeRank Studio" />
-  </a>
+  </a> -->
   <a href="mailto:dcs20095@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
