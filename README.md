@@ -79,13 +79,14 @@
 
 ## Featured Projects
 
-### [FastAPI Backend Journey](https://github.com/dc-singh/fastapi-backend-journey-)
-My flagship FastAPI learning journey — building production-style REST APIs with clean architecture, validation, authentication and database integration, step by step.
-`Python` `FastAPI` `REST API` `PostgreSQL`
 
 ### [Expense Tracker with Budget API](https://github.com/dc-singh/Expense_tracker_with_budget_API)
 A budget-tracking API to create expenses, set budgets and monitor spending — designed with proper REST endpoints, request validation and structured responses.
 `Python` `FastAPI` `REST API` `Swagger`
+
+### [FastAPI Backend Journey](https://github.com/dc-singh/fastapi-backend-journey-)
+My flagship FastAPI learning journey — building production-style REST APIs with clean architecture, validation, authentication and database integration, step by step.
+`Python` `FastAPI` `REST API` `PostgreSQL`
 
 
 ### [Task Management](https://github.com/dc-singh/Task_management)
