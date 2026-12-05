@@ -103,7 +103,7 @@ A task-management application for creating, organising and tracking tasks — bu
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dc-singh&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" alt="Nakul Kumar's GitHub stats" />
+  <!-- <img src="https://github-readme-stats.vercel.app/api?username=dc-singh&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" alt="Nakul Kumar's GitHub stats" /> -->
   <img src="https://streak-stats.demolab.com/?user=dc-singh&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
