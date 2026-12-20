@@ -79,6 +79,9 @@
 
 ## Featured Projects
 
+### ⚙️ [HireTrack API](https://github.com/dc-singh/HireTrack)
+Comming Soon.
+
 
 ### ⚙️ [Expense Tracker with Budget API](https://github.com/dc-singh/Expense_tracker_with_budget_API)
 A budget-tracking API to create expenses, set budgets and monitor spending — designed with proper REST endpoints, request validation and structured responses.
