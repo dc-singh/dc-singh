@@ -57,7 +57,7 @@
 ![REST API](https://img.shields.io/badge/REST_API-2ea043?style=for-the-badge&logo=fastapi&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+
 
 **Databases & Cloud**
 
@@ -79,7 +79,7 @@
 
 ### Featured project
 
-**[HireTrack](https://github.com/dc-singh/HireTrack)** — job-application tracking API
+**⚙️ [HireTrack](https://github.com/dc-singh/HireTrack)** — job-application tracking API
 
 [![tests](https://github.com/dc-singh/HireTrack/actions/workflows/tests.yml/badge.svg)](https://github.com/dc-singh/HireTrack/actions/workflows/tests.yml)
 
@@ -95,9 +95,7 @@ schema is versioned with Alembic so a fresh clone builds itself with `alembic up
 - Per-user analytics: totals, funnel, response rate, stale applications
 - Liveness/readiness split, JWT auth with bcrypt, CI on every push
 
----
-
-### Working with
+-- Working with
 
 `Python` · `FastAPI` · `PostgreSQL` · `SQLAlchemy` · `Pydantic` · `Alembic` · `JWT` · `pytest` ·
 `Git` · `REST`
