@@ -77,10 +77,32 @@
 
 ---
 
-## Featured Projects
+### Featured project
 
-### ⚙️ [HireTrack API](https://github.com/dc-singh/HireTrack)
-Comming Soon.
+**[HireTrack](https://github.com/dc-singh/HireTrack)** — job-application tracking API
+
+[![tests](https://github.com/dc-singh/HireTrack/actions/workflows/tests.yml/badge.svg)](https://github.com/dc-singh/HireTrack/actions/workflows/tests.yml)
+
+FastAPI · PostgreSQL · SQLAlchemy 2.0 · Alembic · JWT · pytest
+
+A multi-tenant API where every query is scoped to the authenticated owner. Foreign records return
+`404` rather than `403`, status changes are recorded in the same transaction as the update, and the
+schema is versioned with Alembic so a fresh clone builds itself with `alembic upgrade head`.
+
+- Application CRUD with a closed status vocabulary
+- Per-verb ownership isolation, covered by tests (read, update, delete)
+- Status-change history and a timeline endpoint
+- Per-user analytics: totals, funnel, response rate, stale applications
+- Liveness/readiness split, JWT auth with bcrypt, CI on every push
+
+---
+
+### Working with
+
+`Python` · `FastAPI` · `PostgreSQL` · `SQLAlchemy` · `Pydantic` · `Alembic` · `JWT` · `pytest` ·
+`Git` · `REST`
+
+Learning in public at [github.com/dc-singh](https://github.com/dc-singh).
 
 
 ### ⚙️ [Expense Tracker with Budget API](https://github.com/dc-singh/Expense_tracker_with_budget_API)
