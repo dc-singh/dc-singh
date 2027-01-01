@@ -79,7 +79,7 @@
 
 ### Featured project
 
-**⚙️ [HireTrack](https://github.com/dc-singh/HireTrack)** — job-application tracking API
+### ⚙️ [HireTrack](https://github.com/dc-singh/HireTrack) — job-application tracking API
 
 [![tests](https://github.com/dc-singh/HireTrack/actions/workflows/tests.yml/badge.svg)](https://github.com/dc-singh/HireTrack/actions/workflows/tests.yml)
 
