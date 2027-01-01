@@ -82,6 +82,7 @@
 ### ⚙️ [HireTrack](https://github.com/dc-singh/HireTrack) — job-application tracking API
 
 [![tests](https://github.com/dc-singh/HireTrack/actions/workflows/tests.yml/badge.svg)](https://github.com/dc-singh/HireTrack/actions/workflows/tests.yml)
+[![Live site](https://img.shields.io/badge/Live--site-HireTrack-4F46E5?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI%2bPHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iOCIgZmlsbD0iIzRmNDZlNSIvPjx0ZXh0IHg9IjE2IiB5PSIyMiIgZm9udC1zaXplPSIxNiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSJ3aGl0ZSIgdGV4dC1hbmNob3I9Im1pZGRsZSI%2bSDwvdGV4dD48L3N2Zz4=)](https://hiretrack-nakul.netlify.app/)
 
 FastAPI · PostgreSQL · SQLAlchemy 2.0 · Alembic · JWT · pytest
 
@@ -101,6 +102,8 @@ schema is versioned with Alembic so a fresh clone builds itself with `alembic up
 `Git` · `REST`
 
 Learning in public at [github.com/dc-singh](https://github.com/dc-singh).
+
+
 
 <br>
 
